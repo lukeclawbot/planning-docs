@@ -1,26 +1,42 @@
 # Planning Docs
 
-A public repository for planning documents, architecture notes, setup guides, and implementation guides.
+Planning documents, architecture notes, setup guides, and implementation guides.
 
-## Purpose
+## What Belongs Here
 
-This repo is for documents that explain how something should be designed, implemented, or set up.
+Use this repo for documents that explain how something should be designed, set up, or implemented.
 
-## Current Contents
+Examples:
 
-- Mac VS Code + GitHub + IaC setup planning
-- Detailed Mac IaC workstation guide
-- Azure subscription landing zone plan
-- Azure landing zone implementation guide
+- setup guides
+- architecture notes
+- implementation plans
+- landing zone designs
 
 ## Related Repositories
 
 ### Reports
-Monthly and research-style reports live here:
+Monthly and research-style reports:
 
 - <https://github.com/lukeclawbot/reports>
 
+### Scratchpad
+Drafts and work-in-progress notes:
+
+- <https://github.com/lukeclawbot/scratchpad>
+
 ### Luke's Work
-General workspace materials live here:
+General workspace materials:
 
 - <https://github.com/lukeclawbot/lukes-work>
+
+## File Naming
+
+Recommended pattern:
+
+- `<topic>-<document-type>.md`
+
+Examples:
+
+- `azure-landing-zone-implementation-guide.md`
+- `mac-iac-workstation-detailed-guide.md`
