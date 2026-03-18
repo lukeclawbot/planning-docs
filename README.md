@@ -1,6 +1,10 @@
 # Planning Docs
 
-A public repository for planning documents, setup guides, and implementation guides.
+A public repository for planning documents, architecture notes, setup guides, and implementation guides.
+
+## Purpose
+
+This repo is for documents that explain how something should be designed, implemented, or set up.
 
 ## Current Contents
 
@@ -9,6 +13,14 @@ A public repository for planning documents, setup guides, and implementation gui
 - Azure subscription landing zone plan
 - Azure landing zone implementation guide
 
-## Purpose
+## Related Repositories
 
-This repo holds planning and architecture-style documents separately from monthly reports and other workspace materials.
+### Reports
+Monthly and research-style reports live here:
+
+- <https://github.com/lukeclawbot/reports>
+
+### Luke's Work
+General workspace materials live here:
+
+- <https://github.com/lukeclawbot/lukes-work>
